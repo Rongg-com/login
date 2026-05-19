@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log
+vendor
+.env
+.env.*.php
+.DS_Store
+.git
+.gitignore
+.vscode
+storage/logs
+bootstrap/cache
+.env.testing
